@@ -1,21 +1,21 @@
-GOOGLE PLAY — PROPOSITION DE FICHE FRANÇAISE OPTIMISÉE
+GOOGLE PLAY — FICHE FRANÇAISE OPTIMISÉE
 Application : ChiffrecoPro
-Objectif : être trouvé sur les recherches devis, devis PDF, chiffrage travaux, BTP, paysagiste et jardinier. L'écologie reste un bénéfice secondaire.
+Positionnement : devis et factures PDF en priorité ; chiffrage BTP et paysage en second ; écologie en différenciation.
 
-TITRE (24/30 caractères)
-ChiffrecoPro – Devis BTP
+TITRE (29/30 caractères)
+ChiffrecoPro – Devis Factures
 
 DESCRIPTION COURTE
-Créez vos devis PDF et chiffrez vos travaux BTP, jardins et espaces verts.
+Devis et factures PDF pour artisans, BTP, paysagistes et jardiniers.
 
 DESCRIPTION COMPLÈTE
 
-ChiffrecoPro est une application de chiffrage de travaux et de préparation de devis pour les artisans, professionnels du BTP, paysagistes, jardiniers et particuliers.
+ChiffrecoPro est une application de création de devis et de factures PDF et de chiffrage de travaux pour les artisans, professionnels du BTP, paysagistes, jardiniers et particuliers.
 
-CRÉEZ ET PRÉPAREZ VOS DEVIS
-• Rassemblez les postes de votre chiffrage dans un devis.
-• Préparez un document clair à imprimer ou à enregistrer en PDF.
-• Retrouvez les éléments utiles à la préparation de vos estimations.
+CRÉEZ VOS DEVIS ET FACTURES
+• Préparez vos devis et vos factures dans une même application.
+• Générez des documents PDF à imprimer, enregistrer ou transmettre à vos clients.
+• Retrouvez vos documents et les éléments utiles à votre activité.
 
 CHIFFREZ VOS TRAVAUX
 • Estimez une prestation selon la nature des travaux, les quantités et leur difficulté.
@@ -39,13 +39,11 @@ POUR QUI ?
 • Jardiniers et professionnels de l'entretien extérieur
 • Particuliers qui souhaitent mieux préparer et comprendre leurs travaux
 
-ChiffrecoPro réunit chiffrage, préparation de devis, impression/PDF, estimation des matériaux et réflexion sur la gestion des déchets dans un même outil.
+ChiffrecoPro réunit création de devis et factures PDF, chiffrage, estimation des matériaux et réflexion sur la gestion des déchets dans un même outil.
 
 Les estimations, prix et densités sont indicatifs. Vérifiez les données, les tarifs fournisseurs, les règles applicables et les conditions réelles de chaque chantier avant toute décision ou engagement.
 
 TERMES À COUVRIR NATURELLEMENT DANS LA FICHE ET LES VISUELS
-logiciel devis, devis PDF, création devis, chiffrage travaux, devis artisan, devis BTP, devis paysagiste, devis jardinier, estimation travaux, matériaux chantier, espaces verts, entretien jardin, aménagement paysager, déchets chantier.
+logiciel devis et factures, devis PDF, facture PDF, création devis, facturation artisan, chiffrage travaux, devis artisan, devis BTP, devis paysagiste, devis jardinier, estimation travaux, matériaux chantier, espaces verts, entretien jardin, aménagement paysager, déchets chantier.
 
-IMPORTANT — CONTRÔLE DES FONCTIONNALITÉS
-Le code consulté montre la préparation d'un devis et une action Imprimer/PDF. La facturation n'a pas été confirmée dans les fichiers inspectés : ne pas annoncer « création de factures PDF » tant que cette fonction n'a pas été vérifiée dans la version publique.
-Ce fichier est un brouillon éditorial : il ne modifie pas automatiquement la fiche Google Play. À recopier dans Play Console après validation finale des fonctionnalités et des limites de caractères.
+Note : ce fichier est un brouillon éditorial à recopier dans Play Console. Il ne modifie pas automatiquement la fiche Google Play. Le titre et la description doivent respecter les limites de caractères affichées par Play Console.

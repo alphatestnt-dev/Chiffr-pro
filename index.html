@@ -4,42 +4,72 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#146b4a">
-<meta name="description" content="ChiffrecoPro aide les artisans et particuliers à estimer leurs travaux, calculer leurs coûts et préparer des devis. Chiffrage, matériaux, outils et déchets.">
+<meta name="description" content="ChiffrecoPro : logiciel de chiffrage et devis pour paysagistes, artisans BTP et particuliers. Estimez main-d’œuvre, matériaux, outils et déchets.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://chiffreco-pro.fr/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="ChiffrecoPro">
-<meta property="og:title" content="ChiffrecoPro – Chiffrage et devis pour artisans">
-<meta property="og:description" content="Estimez vos travaux, calculez vos coûts et préparez vos devis avec un outil de chiffrage pour artisans et particuliers.">
+<meta property="og:title" content="ChiffrecoPro – Devis et chiffrage de travaux">
+<meta property="og:description" content="Chiffrez vos chantiers, préparez vos devis et estimez matériaux, main-d’œuvre et déchets. Pour paysagistes, artisans BTP et particuliers.">
 <meta property="og:url" content="https://chiffreco-pro.fr/">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ChiffrecoPro – Devis et chiffrage de travaux">
+<meta name="twitter:description" content="Chiffrez vos chantiers, préparez vos devis et estimez matériaux, main-d’œuvre et déchets.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
-<title>ChiffrecoPro – Chiffrage et devis pour artisans</title>
+<title>ChiffrecoPro – Devis et chiffrage de travaux</title>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "ChiffrecoPro",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web, Android",
-  "url": "https://chiffreco-pro.fr/",
-  "description": "Outil de chiffrage de travaux pour artisans et particuliers : estimation des coûts, matériaux, outils, déchets et préparation de devis.",
-  "offers": [
+  "@graph": [
     {
-      "@type": "Offer",
-      "name": "Particulier",
-      "price": "2.99",
-      "priceCurrency": "EUR",
-      "description": "Trois évaluations gratuites, puis abonnement mensuel."
+      "@type": "Organization",
+      "@id": "https://chiffreco-pro.fr/#organization",
+      "name": "ChiffrecoPro",
+      "url": "https://chiffreco-pro.fr/"
     },
     {
-      "@type": "Offer",
-      "name": "Professionnel",
-      "price": "9.99",
-      "priceCurrency": "EUR",
-      "description": "Abonnement mensuel aux fonctions professionnelles de chiffrage et de devis."
+      "@type": "WebSite",
+      "@id": "https://chiffreco-pro.fr/#website",
+      "url": "https://chiffreco-pro.fr/",
+      "name": "ChiffrecoPro",
+      "inLanguage": "fr-FR",
+      "publisher": { "@id": "https://chiffreco-pro.fr/#organization" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://chiffreco-pro.fr/#application",
+      "name": "ChiffrecoPro",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Android",
+      "inLanguage": "fr-FR",
+      "url": "https://chiffreco-pro.fr/",
+      "description": "Outil de chiffrage de travaux et de préparation de devis pour paysagistes, artisans du BTP et particuliers. Estimation des coûts, main-d’œuvre, matériaux, outils, déchets et indicateurs écologiques.",
+      "featureList": [
+        "Chiffrage et estimation de travaux",
+        "Préparation de devis",
+        "Catalogue de matériaux et fournitures",
+        "Estimation des volumes et déchets",
+        "Indicateurs de tri, réemploi et valorisation"
+      ],
+      "publisher": { "@id": "https://chiffreco-pro.fr/#organization" },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Particulier",
+          "price": "2.99",
+          "priceCurrency": "EUR",
+          "description": "Trois évaluations gratuites, puis abonnement mensuel."
+        },
+        {
+          "@type": "Offer",
+          "name": "Professionnel",
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "description": "Abonnement mensuel aux fonctions professionnelles de chiffrage et de devis."
+        }
+      ]
     }
   ]
 }

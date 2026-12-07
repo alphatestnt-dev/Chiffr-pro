@@ -1,41 +1,51 @@
-GOOGLE PLAY — PROPOSITION DE FICHE FRANÇAISE
+GOOGLE PLAY — PROPOSITION DE FICHE FRANÇAISE OPTIMISÉE
 Application : ChiffrecoPro
-Titre proposé (24/30 caractères) : ChiffrecoPro – Devis BTP
-Description courte (73/80 caractères) : Chiffrez vos travaux, préparez vos devis et estimez matériaux et déchets.
-Description complète (2021/4000 caractères) :
+Objectif : être trouvé sur les recherches devis, devis PDF, chiffrage travaux, BTP, paysagiste et jardinier. L'écologie reste un bénéfice secondaire.
 
-ChiffrecoPro vous aide à estimer le coût de travaux et à préparer vos devis, que vous soyez professionnel du bâtiment, paysagiste, artisan ou particulier.
+TITRE (24/30 caractères)
+ChiffrecoPro – Devis BTP
 
-UN OUTIL DE CHIFFRAGE POUR VOS TRAVAUX
-• Estimez une prestation à partir de la nature des travaux, des quantités et de leur difficulté.
-• Prenez en compte la main-d’œuvre, le taux horaire, les déplacements et les autres coûts.
-• Ajustez les montants et les paramètres de votre estimation selon votre chantier.
+DESCRIPTION COURTE
+Créez vos devis PDF et chiffrez vos travaux BTP, jardins et espaces verts.
 
-PRÉPAREZ VOS DEVIS
-• Rassemblez les postes de votre chiffrage.
-• Ajoutez les matériaux, fournitures, outils, machines et engins.
-• Préparez un devis et retrouvez vos éléments dans l’historique.
+DESCRIPTION COMPLÈTE
+
+ChiffrecoPro est une application de chiffrage de travaux et de préparation de devis pour les artisans, professionnels du BTP, paysagistes, jardiniers et particuliers.
+
+CRÉEZ ET PRÉPAREZ VOS DEVIS
+• Rassemblez les postes de votre chiffrage dans un devis.
+• Préparez un document clair à imprimer ou à enregistrer en PDF.
+• Retrouvez les éléments utiles à la préparation de vos estimations.
+
+CHIFFREZ VOS TRAVAUX
+• Estimez une prestation selon la nature des travaux, les quantités et leur difficulté.
+• Prenez en compte la main-d'œuvre, le taux horaire, les déplacements et les autres coûts.
+• Ajustez les montants et paramètres à la réalité de votre chantier.
+
+POUR LE BTP, LES PAYSAGISTES ET LES JARDINIERS
+• Préparez vos estimations pour les travaux du bâtiment et les chantiers d'artisan.
+• Évaluez les prestations d'entretien de jardin et d'aménagement paysager.
+• Structurez les coûts de main-d'œuvre, matériaux, fournitures, outils et engins.
 
 MATÉRIAUX ET FOURNITURES
-Explorez un catalogue organisé par métier et catégorie. Les prix affichés sont indicatifs et peuvent être adaptés à vos fournisseurs, marques, dimensions et conditions d’achat.
+Explorez un catalogue organisé par métier et catégorie. Les prix affichés sont indicatifs et peuvent être adaptés à vos fournisseurs, marques, dimensions et conditions d'achat.
 
-SUIVEZ LES VOLUMES ET LES DÉCHETS
-Estimez le volume et le poids indicatif de certains déchets à partir des dimensions ou d’un volume renseigné. Distinguez les flux et identifiez les possibilités de tri, de broyage, de réemploi ou de valorisation.
-
-UNE APPROCHE ÉCOLOGIQUE
-ChiffrecoPro propose des indicateurs simples pour examiner les actions envisagées sur un chantier : tri, réemploi, valorisation, traitement local, déplacements optimisés et recherche de fournisseurs locaux. Ces indicateurs sont des outils d’aide à la réflexion ; ils ne constituent pas un bilan carbone certifié.
+GESTION DES DÉCHETS ET APPROCHE ÉCOLOGIQUE
+Estimez certains volumes et poids indicatifs de déchets. Identifiez les possibilités de tri, de broyage, de réemploi ou de valorisation. Ces indicateurs sont des outils d'aide à la réflexion et ne constituent pas un bilan carbone certifié.
 
 POUR QUI ?
-• Paysagistes et professionnels des espaces verts
 • Artisans et entreprises du bâtiment
-• Professionnels qui préparent et évaluent des chantiers
-• Particuliers qui souhaitent mieux comprendre et comparer leurs travaux
+• Paysagistes et entreprises d'espaces verts
+• Jardiniers et professionnels de l'entretien extérieur
+• Particuliers qui souhaitent mieux préparer et comprendre leurs travaux
 
-ChiffrecoPro réunit chiffrage, préparation de devis, estimation des matériaux et réflexion sur la gestion des déchets dans un même outil.
+ChiffrecoPro réunit chiffrage, préparation de devis, impression/PDF, estimation des matériaux et réflexion sur la gestion des déchets dans un même outil.
 
 Les estimations, prix et densités sont indicatifs. Vérifiez les données, les tarifs fournisseurs, les règles applicables et les conditions réelles de chaque chantier avant toute décision ou engagement.
 
-Mots-clés à travailler naturellement dans la fiche et les visuels :
-logiciel de devis, chiffrage travaux, devis artisan, devis paysagiste, logiciel BTP, estimation travaux, matériaux chantier, calcul déchets chantier, gestion écologique chantier.
+TERMES À COUVRIR NATURELLEMENT DANS LA FICHE ET LES VISUELS
+logiciel devis, devis PDF, création devis, chiffrage travaux, devis artisan, devis BTP, devis paysagiste, devis jardinier, estimation travaux, matériaux chantier, espaces verts, entretien jardin, aménagement paysager, déchets chantier.
 
-Note : ce fichier est un brouillon éditorial à recopier dans Play Console. Il ne modifie pas automatiquement la fiche Google Play. Ne pas ajouter de prix, de promesse de classement ou de mots-clés répétés artificiellement au titre ou à la description.
+IMPORTANT — CONTRÔLE DES FONCTIONNALITÉS
+Le code consulté montre la préparation d'un devis et une action Imprimer/PDF. La facturation n'a pas été confirmée dans les fichiers inspectés : ne pas annoncer « création de factures PDF » tant que cette fonction n'a pas été vérifiée dans la version publique.
+Ce fichier est un brouillon éditorial : il ne modifie pas automatiquement la fiche Google Play. À recopier dans Play Console après validation finale des fonctionnalités et des limites de caractères.

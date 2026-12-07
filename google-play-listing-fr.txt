@@ -12,10 +12,11 @@ DESCRIPTION COMPLÈTE
 
 ChiffrecoPro est une application de création de devis et de factures PDF et de chiffrage de travaux pour les artisans, professionnels du BTP, paysagistes, jardiniers et particuliers.
 
-CRÉEZ VOS DEVIS ET FACTURES
-• Préparez vos devis et vos factures dans une même application.
-• Générez des documents PDF à imprimer, enregistrer ou transmettre à vos clients.
-• Retrouvez vos documents et les éléments utiles à votre activité.
+DEVIS ET FACTURES PDF
+• Préparez un devis à partir de votre chiffrage.
+• Créez vos factures depuis un chiffrage.
+• Imprimez vos factures ou enregistrez-les en PDF.
+• Consultez vos factures enregistrées depuis l'espace Factures PRO.
 
 CHIFFREZ VOS TRAVAUX
 • Estimez une prestation selon la nature des travaux, les quantités et leur difficulté.
@@ -39,11 +40,11 @@ POUR QUI ?
 • Jardiniers et professionnels de l'entretien extérieur
 • Particuliers qui souhaitent mieux préparer et comprendre leurs travaux
 
-ChiffrecoPro réunit création de devis et factures PDF, chiffrage, estimation des matériaux et réflexion sur la gestion des déchets dans un même outil.
+ChiffrecoPro réunit chiffrage, préparation de devis, création de factures PDF, estimation des matériaux et réflexion sur la gestion des déchets dans un même outil.
 
 Les estimations, prix et densités sont indicatifs. Vérifiez les données, les tarifs fournisseurs, les règles applicables et les conditions réelles de chaque chantier avant toute décision ou engagement.
 
 TERMES À COUVRIR NATURELLEMENT DANS LA FICHE ET LES VISUELS
 logiciel devis et factures, devis PDF, facture PDF, création devis, facturation artisan, chiffrage travaux, devis artisan, devis BTP, devis paysagiste, devis jardinier, estimation travaux, matériaux chantier, espaces verts, entretien jardin, aménagement paysager, déchets chantier.
 
-Note : ce fichier est un brouillon éditorial à recopier dans Play Console. Il ne modifie pas automatiquement la fiche Google Play. Le titre et la description doivent respecter les limites de caractères affichées par Play Console.
+Cette fiche est un brouillon éditorial à recopier dans Play Console. Elle ne modifie pas automatiquement la fiche Google Play. Le titre et la description doivent respecter les limites de caractères affichées par Play Console.

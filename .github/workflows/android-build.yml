@@ -1,12 +1,17 @@
-name: Build Chiffr’EcoPro Android
+name: Build ChiffrecoPro Android
 
 on:
   push:
-    branches: [ main ]
+    branches:
+      - main
+      - catalogue-etendu-vegetaux-fournitures
     paths:
       - 'android/**'
       - '.github/workflows/android-build.yml'
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   build:
@@ -26,6 +31,9 @@ jobs:
         with:
           gradle-version: '8.13'
 
+      - name: Verify Gradle
+        run: gradle --version
+
       - name: Build debug APK
         run: gradle -p android assembleDebug
 
@@ -39,3 +47,4 @@ jobs:
           path: |
             android/app/build/outputs/apk/debug/*.apk
             android/app/build/outputs/bundle/release/*.aab
+          if-no-files-found: error
